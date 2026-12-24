@@ -2,6 +2,8 @@
 
 silicon-lab tells you whether configuration B beats configuration A on one machine, and by how much. It runs both arms in A-B-B-A blocks, keeps the raw timings in JSON and reports the mean paired difference with a bootstrap interval.
 
+**Zero dependencies.** silicon-lab is Python's standard library and nothing else. Hatchling packages it, and pytest and Ruff only check it.
+
 ## Quick start
 
 ```
