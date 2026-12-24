@@ -1,0 +1,180 @@
+{"round": 0, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 2, "own": 2}
+{"round": 0, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 0, "own": 0}
+{"round": 0, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 431, "own": 2}
+{"round": 0, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 432, "own": 2}
+{"round": 0, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 0, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 0, "own": 0}
+{"round": 0, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": 2}
+{"round": 0, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 2, "own": 2}
+{"round": 0, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 0, "own": 0}
+{"round": 1, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 435, "own": 2}
+{"round": 1, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 0, "own": 0}
+{"round": 1, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 2, "own": 2}
+{"round": 1, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 0, "own": 0}
+{"round": 1, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 443, "delivered": 432, "own": 2}
+{"round": 1, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": 2}
+{"round": 1, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 2, "own": 2}
+{"round": 1, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 2, "own": 2}
+{"round": 1, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 0, "own": 0}
+{"round": 2, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 2, "own": 2}
+{"round": 2, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 0, "own": 0}
+{"round": 2, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 2, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 2, "own": 2}
+{"round": 2, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 444, "delivered": 434, "own": 2}
+{"round": 2, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 0, "own": 0}
+{"round": 2, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": 2}
+{"round": 2, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 433, "own": 2}
+{"round": 2, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 0, "own": 0}
+{"round": 3, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 2, "own": 2}
+{"round": 3, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 433, "own": 2}
+{"round": 3, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 3, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 2, "own": 2}
+{"round": 3, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 444, "delivered": 433, "own": 2}
+{"round": 3, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": 2}
+{"round": 3, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 0, "own": 0}
+{"round": 3, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 0, "own": 0}
+{"round": 3, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 0, "own": 0}
+{"round": 4, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 0, "own": 0}
+{"round": 4, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 433, "own": 2}
+{"round": 4, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 4, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 4, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 4, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 2, "own": 2}
+{"round": 4, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 0, "own": 0}
+{"round": 4, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": 2}
+{"round": 4, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 446, "delivered": 434, "own": 2}
+{"round": 5, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 2, "own": 2}
+{"round": 5, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 2, "own": 2}
+{"round": 5, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 0, "own": 0}
+{"round": 5, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 2, "own": 2}
+{"round": 5, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 5, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 439, "delivered": 433, "own": 2}
+{"round": 5, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 0, "own": 0}
+{"round": 5, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 443, "delivered": 433, "own": 2}
+{"round": 5, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 0, "own": 0}
+{"round": 6, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 2, "own": 2}
+{"round": 6, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": 2}
+{"round": 6, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 0, "own": 0}
+{"round": 6, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 434, "own": 2}
+{"round": 6, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 0, "own": 0}
+{"round": 6, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 430, "own": 2}
+{"round": 6, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 2, "own": 2}
+{"round": 6, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 0, "own": 0}
+{"round": 6, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 2, "own": 2}
+{"round": 7, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 7, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 0, "own": 0}
+{"round": 7, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 443, "delivered": 433, "own": 2}
+{"round": 7, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 433, "own": 2}
+{"round": 7, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 0, "own": 0}
+{"round": 7, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 7, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 7, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 7, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": 2}
+{"round": 8, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": 2}
+{"round": 8, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 448, "delivered": 434, "own": 2}
+{"round": 8, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 0, "own": 0}
+{"round": 8, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 0, "own": 0}
+{"round": 8, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 8, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 8, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 8, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 443, "delivered": 435, "own": 2}
+{"round": 8, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": 2}
+{"round": 9, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 0, "own": 0}
+{"round": 9, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 447, "delivered": 435, "own": 2}
+{"round": 9, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 9, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 9, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 2, "own": 2}
+{"round": 9, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 0, "own": 0}
+{"round": 9, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": 2}
+{"round": 9, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 0, "own": 0}
+{"round": 9, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 447, "delivered": 435, "own": 2}
+{"round": 10, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 2, "own": 2}
+{"round": 10, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 0, "own": 0}
+{"round": 10, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 2, "own": 2}
+{"round": 10, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 433, "own": 2}
+{"round": 10, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 439, "delivered": 433, "own": 2}
+{"round": 10, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 0, "own": 0}
+{"round": 10, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 0, "own": 0}
+{"round": 10, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 2, "own": 2}
+{"round": 10, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 11, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 11, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 441, "delivered": 434, "own": 2}
+{"round": 11, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 443, "delivered": 434, "own": 2}
+{"round": 11, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": 2}
+{"round": 11, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 11, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 11, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 11, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 11, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 2, "own": 2}
+{"round": 12, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 435, "own": 2}
+{"round": 12, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 12, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 12, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 435, "own": 2}
+{"round": 12, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 0, "own": 0}
+{"round": 12, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": 2}
+{"round": 12, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": 0}
+{"round": 12, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": 2}
+{"round": 12, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 13, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 2, "own": 2}
+{"round": 13, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 443, "delivered": 436, "own": 2}
+{"round": 13, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 436, "own": 2}
+{"round": 13, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 2, "own": 2}
+{"round": 13, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": 2}
+{"round": 13, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 0, "own": 0}
+{"round": 13, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 0, "own": 0}
+{"round": 13, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 417, "delivered": 0, "own": 0}
+{"round": 13, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 2, "own": 2}
+{"round": 14, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 0, "own": 0}
+{"round": 14, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 2, "own": 2}
+{"round": 14, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 2, "own": 2}
+{"round": 14, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 0, "own": 0}
+{"round": 14, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 426, "own": 2}
+{"round": 14, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 14, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 14, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 427, "own": 2}
+{"round": 14, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 2, "own": 2}
+{"round": 15, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 2, "own": 2}
+{"round": 15, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 428, "own": 2}
+{"round": 15, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 0, "own": 0}
+{"round": 15, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 15, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 0, "own": 0}
+{"round": 15, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 430, "own": 2}
+{"round": 15, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": 2}
+{"round": 15, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": 2}
+{"round": 15, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 0, "own": 0}
+{"round": 16, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 2, "own": 2}
+{"round": 16, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 2, "own": 2}
+{"round": 16, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 0, "own": 0}
+{"round": 16, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 430, "own": 2}
+{"round": 16, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 16, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 2, "own": 2}
+{"round": 16, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 431, "delivered": 0, "own": 0}
+{"round": 16, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 442, "delivered": 430, "own": 2}
+{"round": 16, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 0, "own": 0}
+{"round": 17, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 0, "own": 0}
+{"round": 17, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 0, "own": 0}
+{"round": 17, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 2, "own": 2}
+{"round": 17, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 428, "delivered": 2, "own": 2}
+{"round": 17, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 442, "delivered": 436, "own": 2}
+{"round": 17, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": 2}
+{"round": 17, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": 0}
+{"round": 17, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 436, "own": 2}
+{"round": 17, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": 2}
+{"round": 18, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 18, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 0, "own": 0}
+{"round": 18, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": 2}
+{"round": 18, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 446, "delivered": 436, "own": 2}
+{"round": 18, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 448, "delivered": 436, "own": 2}
+{"round": 18, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 439, "delivered": 2, "own": 2}
+{"round": 18, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 441, "delivered": 2, "own": 2}
+{"round": 18, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 441, "delivered": 0, "own": 0}
+{"round": 18, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 412, "delivered": 0, "own": 0}
+{"round": 19, "form": "bare", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 412, "delivered": 0, "own": 0}
+{"round": 19, "form": "bundle", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 412, "delivered": 0, "own": 0}
+{"round": 19, "form": "bundle, hardened", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": 2}
+{"round": 19, "form": "bundle", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 420, "own": 2}
+{"round": 19, "form": "bare", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 416, "delivered": 2, "own": 2}
+{"round": 19, "form": "bundle, hardened", "how": "parent of sysctl", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 416, "delivered": 0, "own": 0}
+{"round": 19, "form": "bare", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": 2}
+{"round": 19, "form": "bundle, hardened", "how": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 420, "own": 2}
+{"round": 19, "form": "bundle", "how": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 2, "own": 2}

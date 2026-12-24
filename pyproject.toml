@@ -34,3 +34,4 @@ select = ["E", "F", "I", "B", "UP"]
 [tool.ruff.lint.per-file-ignores]
 # Markdown table rows cannot be wrapped.
 "reports/*/build.py" = ["E501"]
+"reports/macos-socket-table/*.py" = ["E501", "E741", "B905"]
