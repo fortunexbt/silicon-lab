@@ -25,4 +25,5 @@ jobs:
           python reports/flock/build.py
           python reports/qwen38/build.py
           python reports/shader/build.py
+          python reports/macos-socket-table/analyze.py
           git diff --exit-code reports

@@ -26,6 +26,10 @@ Three earlier measurements, rebuilt from their committed raw data. CI reruns eac
 - [qwen38](reports/qwen38/REPORT.md) measured a median 42.13 tok/s decode for a local 35B model on a 24 GB M4. It isn't a paired design.
 - [shader](reports/shader/REPORT.md) sets a 1.3 FPS noise band from three repeat captures of one Minecraft shader profile, then reads six matched pairs against it.
 
+A fourth report has its own runner, because it asks a yes-or-no question instead of timing two arms.
+
+- [macos-socket-table](reports/macos-socket-table/README.md) shows that on macOS 27.3.1 `netstat` lists no sockets, and gives no error, when an ad-hoc signed program such as Homebrew's tmux or Node starts it. Use `lsof` there. CI recomputes its tables from the recorded counts.
+
 Run the checks with `pip install -e ".[dev]"` then `ruff check . && ruff format --check . && pytest`.
 
 ## Sources and licence

@@ -1,0 +1,901 @@
+{
+ "cells": [
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    383,
+    569
+   ],
+   "delivered": [
+    2,
+    2
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist64",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    383,
+    569
+   ],
+   "delivered": [
+    2,
+    2
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist_n",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    383,
+    569
+   ],
+   "delivered": [
+    2,
+    2
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    65,
+    87
+   ],
+   "delivered": [
+    1,
+    1
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist64",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    65,
+    87
+   ],
+   "delivered": [
+    1,
+    1
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist_n",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    65,
+    87
+   ],
+   "delivered": [
+    1,
+    1
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "adhoc-launcher",
+   "table": "unix-domain (control)",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    1859,
+    2236
+   ],
+   "delivered": [
+    1859,
+    2236
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    389,
+    558
+   ],
+   "delivered": [
+    2,
+    2
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist64",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    389,
+    558
+   ],
+   "delivered": [
+    2,
+    2
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist_n",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    389,
+    558
+   ],
+   "delivered": [
+    2,
+    2
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    66,
+    94
+   ],
+   "delivered": [
+    1,
+    1
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist64",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    66,
+    94
+   ],
+   "delivered": [
+    1,
+    1
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist_n",
+   "outcome": "own-only",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    66,
+    94
+   ],
+   "delivered": [
+    1,
+    1
+   ]
+  },
+  {
+   "caller": "adhoc",
+   "launcher": "shell",
+   "table": "unix-domain (control)",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    1849,
+    2191
+   ],
+   "delivered": [
+    1849,
+    2191
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist_n",
+   "outcome": "full",
+   "k": 19,
+   "n": 20,
+   "ci": [
+    0.764,
+    0.991
+   ],
+   "stable": false,
+   "announced": [
+    371,
+    565
+   ],
+   "delivered": [
+    370,
+    554
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist_n",
+   "outcome": "full",
+   "k": 19,
+   "n": 20,
+   "ci": [
+    0.764,
+    0.991
+   ],
+   "stable": false,
+   "announced": [
+    66,
+    89
+   ],
+   "delivered": [
+    65,
+    83
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "adhoc-launcher",
+   "table": "sysctl child: net.inet.tcp.pcblist_n",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    363,
+    558
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "adhoc-launcher",
+   "table": "sysctl child: net.inet.udp.pcblist_n",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    65,
+    102
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "adhoc-launcher",
+   "table": "unix-domain (control)",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    1846,
+    2216
+   ],
+   "delivered": [
+    1846,
+    2216
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist_n",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    388,
+    584
+   ],
+   "delivered": [
+    388,
+    569
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist_n",
+   "outcome": "full",
+   "k": 17,
+   "n": 20,
+   "ci": [
+    0.64,
+    0.948
+   ],
+   "stable": false,
+   "announced": [
+    64,
+    114
+   ],
+   "delivered": [
+    64,
+    83
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "shell",
+   "table": "sysctl child: net.inet.tcp.pcblist_n",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    391,
+    584
+   ],
+   "delivered": [
+    391,
+    569
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "shell",
+   "table": "sysctl child: net.inet.udp.pcblist_n",
+   "outcome": "full",
+   "k": 17,
+   "n": 20,
+   "ci": [
+    0.64,
+    0.948
+   ],
+   "stable": false,
+   "announced": [
+    64,
+    114
+   ],
+   "delivered": [
+    64,
+    83
+   ]
+  },
+  {
+   "caller": "developer-id",
+   "launcher": "shell",
+   "table": "unix-domain (control)",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    1857,
+    2225
+   ],
+   "delivered": [
+    1857,
+    2225
+   ]
+  },
+  {
+   "caller": "netstat",
+   "launcher": "adhoc-launcher",
+   "table": "netstat -p tcp",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    393,
+    570
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "netstat",
+   "launcher": "adhoc-launcher",
+   "table": "netstat -p udp",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    67,
+    90
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "netstat",
+   "launcher": "shell",
+   "table": "netstat -p tcp",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    386,
+    571
+   ],
+   "delivered": [
+    392,
+    564
+   ]
+  },
+  {
+   "caller": "netstat",
+   "launcher": "shell",
+   "table": "netstat -p udp",
+   "outcome": "full",
+   "k": 18,
+   "n": 20,
+   "ci": [
+    0.699,
+    0.972
+   ],
+   "stable": false,
+   "announced": [
+    67,
+    102
+   ],
+   "delivered": [
+    64,
+    81
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    390,
+    573
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist64",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    390,
+    574
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.tcp.pcblist_n",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    390,
+    567
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    63,
+    92
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist64",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    63,
+    92
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "net.inet.udp.pcblist_n",
+   "outcome": "empty",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    63,
+    92
+   ],
+   "delivered": [
+    0,
+    0
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "adhoc-launcher",
+   "table": "unix-domain (control)",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    1856,
+    2222
+   ],
+   "delivered": [
+    1857,
+    2222
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    390,
+    573
+   ],
+   "delivered": [
+    375,
+    562
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist64",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    393,
+    573
+   ],
+   "delivered": [
+    379,
+    561
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "net.inet.tcp.pcblist_n",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    390,
+    582
+   ],
+   "delivered": [
+    387,
+    566
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist",
+   "outcome": "full",
+   "k": 17,
+   "n": 20,
+   "ci": [
+    0.64,
+    0.948
+   ],
+   "stable": false,
+   "announced": [
+    63,
+    107
+   ],
+   "delivered": [
+    63,
+    79
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist64",
+   "outcome": "full",
+   "k": 17,
+   "n": 20,
+   "ci": [
+    0.64,
+    0.948
+   ],
+   "stable": false,
+   "announced": [
+    63,
+    101
+   ],
+   "delivered": [
+    63,
+    80
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "net.inet.udp.pcblist_n",
+   "outcome": "full",
+   "k": 19,
+   "n": 20,
+   "ci": [
+    0.764,
+    0.991
+   ],
+   "stable": false,
+   "announced": [
+    63,
+    91
+   ],
+   "delivered": [
+    63,
+    80
+   ]
+  },
+  {
+   "caller": "sysctl",
+   "launcher": "shell",
+   "table": "unix-domain (control)",
+   "outcome": "full",
+   "k": 20,
+   "n": 20,
+   "ci": [
+    0.839,
+    1.0
+   ],
+   "stable": true,
+   "announced": [
+    1853,
+    2242
+   ],
+   "delivered": [
+    1853,
+    2241
+   ]
+  }
+ ],
+ "reads": 720,
+ "withheld_reads": 440,
+ "withheld_reads_reporting_an_error": 0,
+ "highest_delivered_share_when_withheld": 0.0154,
+ "lowest_delivered_share_when_granted": 0.6842,
+ "granted_reads_below_90_percent": 17,
+ "scope": {
+  "rounds": 20,
+  "own_listeners_seen": [
+   2
+  ],
+  "child_listeners_seen": [
+   0
+  ]
+ }
+}

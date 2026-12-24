@@ -1,0 +1,980 @@
+{"round": 0, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 527, "delivered": 406, "own": 2}
+{"round": 0, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 68, "own": 1}
+{"round": 0, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2216, "delivered": 1623, "own": -1}
+{"round": 0, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2216, "delivered": 593, "own": -1}
+{"round": 0, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 521, "delivered": 0, "own": 0}
+{"round": 0, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 0, "own": 0}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 520, "delivered": 520, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 537, "delivered": 534, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 542, "delivered": 540, "own": 0}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 73, "delivered": 64, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": 0}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2242, "delivered": 1648, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2221, "delivered": 593, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 525, "delivered": 0, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 525, "delivered": 0, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 525, "delivered": 0, "own": 0}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": 0}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2222, "delivered": 1628, "own": -1}
+{"round": 0, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2225, "delivered": 594, "own": -1}
+{"round": 0, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 555, "delivered": 552, "own": 2}
+{"round": 0, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 66, "own": 1}
+{"round": 0, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2225, "delivered": 1629, "own": -1}
+{"round": 0, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2225, "delivered": 596, "own": -1}
+{"round": 0, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 556, "delivered": 553, "own": 0}
+{"round": 0, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 66, "own": 0}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": 2}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": 1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2191, "delivered": 1595, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2191, "delivered": 596, "own": -1}
+{"round": 0, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 556, "delivered": 0, "own": -1}
+{"round": 0, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 0, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 548, "delivered": 548, "own": -1}
+{"round": 0, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 65, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": 2}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": 1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2163, "delivered": 1567, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2163, "delivered": 596, "own": -1}
+{"round": 0, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 1, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 572, "delivered": 569, "own": 2}
+{"round": 1, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 65, "own": 1}
+{"round": 1, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2196, "delivered": 1600, "own": -1}
+{"round": 1, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2196, "delivered": 596, "own": -1}
+{"round": 1, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 572, "delivered": 569, "own": 0}
+{"round": 1, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 65, "own": 0}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 563, "delivered": 562, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 567, "delivered": 561, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 574, "delivered": 566, "own": 0}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": 0}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2214, "delivered": 1620, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2214, "delivered": 594, "own": -1}
+{"round": 1, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 560, "delivered": 564, "own": -1}
+{"round": 1, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 67, "delivered": 64, "own": -1}
+{"round": 1, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 570, "delivered": 0, "own": -1}
+{"round": 1, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 0, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 573, "delivered": 0, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 574, "delivered": 0, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 558, "delivered": 0, "own": 0}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 64, "delivered": 0, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 70, "delivered": 0, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 69, "delivered": 0, "own": 0}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2174, "delivered": 1580, "own": -1}
+{"round": 1, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2169, "delivered": 594, "own": -1}
+{"round": 1, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 565, "delivered": 554, "own": 2}
+{"round": 1, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 66, "own": 1}
+{"round": 1, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2206, "delivered": 1611, "own": -1}
+{"round": 1, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2214, "delivered": 595, "own": -1}
+{"round": 1, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 558, "delivered": 0, "own": 0}
+{"round": 1, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": 0}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 550, "delivered": 2, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 550, "delivered": 2, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 550, "delivered": 2, "own": 2}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 66, "delivered": 1, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 66, "delivered": 1, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 1, "own": 1}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2166, "delivered": 1571, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2170, "delivered": 595, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 558, "delivered": 2, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 558, "delivered": 2, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 558, "delivered": 2, "own": 2}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": 1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2170, "delivered": 1575, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2170, "delivered": 595, "own": -1}
+{"round": 1, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 2, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 560, "delivered": 550, "own": 2}
+{"round": 2, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 66, "own": 1}
+{"round": 2, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2158, "delivered": 1563, "own": -1}
+{"round": 2, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2158, "delivered": 595, "own": -1}
+{"round": 2, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 550, "delivered": 0, "own": 0}
+{"round": 2, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": 0}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 549, "delivered": 541, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 549, "delivered": 541, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 562, "delivered": 552, "own": 0}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 67, "delivered": 67, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 68, "delivered": 67, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 67, "own": 0}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2172, "delivered": 1577, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2174, "delivered": 595, "own": -1}
+{"round": 2, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 547, "delivered": 553, "own": -1}
+{"round": 2, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 67, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 551, "delivered": 2, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 551, "delivered": 2, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 551, "delivered": 2, "own": 2}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": 1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 2236, "delivered": 1641, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 2236, "delivered": 595, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 551, "delivered": 0, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 551, "delivered": 0, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 546, "delivered": 0, "own": 0}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 63, "delivered": 0, "own": 0}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1964, "delivered": 1605, "own": -1}
+{"round": 2, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1978, "delivered": 359, "own": -1}
+{"round": 2, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 548, "delivered": 0, "own": -1}
+{"round": 2, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 0, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 553, "delivered": 2, "own": 2}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 75, "delivered": 1, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 75, "delivered": 1, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 75, "delivered": 1, "own": 1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1956, "delivered": 1597, "own": -1}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1956, "delivered": 359, "own": -1}
+{"round": 2, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 584, "delivered": 566, "own": 2}
+{"round": 2, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 72, "delivered": 72, "own": 1}
+{"round": 2, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1885, "delivered": 1527, "own": -1}
+{"round": 2, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1885, "delivered": 358, "own": -1}
+{"round": 2, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 584, "delivered": 566, "own": 0}
+{"round": 2, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 72, "delivered": 72, "own": 0}
+{"round": 2, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 3, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 566, "delivered": 558, "own": 2}
+{"round": 3, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 74, "delivered": 74, "own": 1}
+{"round": 3, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1867, "delivered": 1506, "own": -1}
+{"round": 3, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1867, "delivered": 361, "own": -1}
+{"round": 3, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 566, "delivered": 558, "own": 0}
+{"round": 3, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 74, "own": 0}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 567, "delivered": 0, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 567, "delivered": 0, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 567, "delivered": 0, "own": 0}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 90, "delivered": 0, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 90, "delivered": 0, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 90, "delivered": 0, "own": 0}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 1500, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 361, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 569, "delivered": 2, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 569, "delivered": 2, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 569, "delivered": 2, "own": 2}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 74, "delivered": 1, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 74, "delivered": 1, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 74, "delivered": 1, "own": 1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 1500, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 361, "own": -1}
+{"round": 3, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 571, "delivered": 564, "own": -1}
+{"round": 3, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 76, "delivered": 73, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 573, "delivered": 556, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 573, "delivered": 556, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 582, "delivered": 564, "own": 0}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 76, "delivered": 73, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 73, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 73, "own": 0}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1865, "delivered": 1504, "own": -1}
+{"round": 3, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 361, "own": -1}
+{"round": 3, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 476, "delivered": 470, "own": 2}
+{"round": 3, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 87, "delivered": 83, "own": 1}
+{"round": 3, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1883, "delivered": 1520, "own": -1}
+{"round": 3, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1883, "delivered": 363, "own": -1}
+{"round": 3, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 461, "delivered": 0, "own": 0}
+{"round": 3, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 0, "own": 0}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": 2}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 83, "delivered": 1, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 83, "delivered": 1, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 1, "own": 1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1866, "delivered": 1503, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1866, "delivered": 363, "own": -1}
+{"round": 3, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 435, "delivered": 0, "own": -1}
+{"round": 3, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 85, "delivered": 0, "own": -1}
+{"round": 3, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 445, "delivered": 2, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 445, "delivered": 2, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 2, "own": 2}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 87, "delivered": 1, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 87, "delivered": 1, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 87, "delivered": 1, "own": 1}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 1498, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 363, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 445, "delivered": 0, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 445, "delivered": 0, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 0, "own": 0}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 88, "delivered": 0, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 88, "delivered": 0, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 89, "delivered": 0, "own": 0}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1856, "delivered": 1493, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 364, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 451, "delivered": 2, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 451, "delivered": 2, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 451, "delivered": 2, "own": 2}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 94, "delivered": 1, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 94, "delivered": 1, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 94, "delivered": 1, "own": 1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1851, "delivered": 1487, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1851, "delivered": 364, "own": -1}
+{"round": 4, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 432, "delivered": 436, "own": -1}
+{"round": 4, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 84, "delivered": 81, "own": -1}
+{"round": 4, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 442, "delivered": 442, "own": 2}
+{"round": 4, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 83, "own": 1}
+{"round": 4, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1846, "delivered": 1481, "own": -1}
+{"round": 4, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1846, "delivered": 365, "own": -1}
+{"round": 4, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 0, "own": 0}
+{"round": 4, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 0, "own": 0}
+{"round": 4, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 483, "delivered": 482, "own": 2}
+{"round": 4, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 100, "delivered": 81, "own": 1}
+{"round": 4, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1897, "delivered": 1532, "own": -1}
+{"round": 4, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 365, "own": -1}
+{"round": 4, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 484, "delivered": 471, "own": 0}
+{"round": 4, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 102, "delivered": 79, "own": 0}
+{"round": 4, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 468, "delivered": 0, "own": -1}
+{"round": 4, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 83, "delivered": 0, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 470, "delivered": 452, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 452, "delivered": 451, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 460, "delivered": 459, "own": 0}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 76, "delivered": 74, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 74, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 74, "own": 0}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1911, "delivered": 1546, "own": -1}
+{"round": 4, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1906, "delivered": 365, "own": -1}
+{"round": 4, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 5, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 460, "delivered": 0, "own": -1}
+{"round": 5, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 77, "delivered": 0, "own": -1}
+{"round": 5, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 371, "delivered": 370, "own": 2}
+{"round": 5, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 73, "delivered": 73, "own": 1}
+{"round": 5, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1896, "delivered": 1534, "own": -1}
+{"round": 5, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1896, "delivered": 362, "own": -1}
+{"round": 5, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 363, "delivered": 0, "own": 0}
+{"round": 5, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 73, "delivered": 0, "own": 0}
+{"round": 5, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 388, "delivered": 388, "own": 2}
+{"round": 5, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 77, "delivered": 77, "own": 1}
+{"round": 5, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1871, "delivered": 1513, "own": -1}
+{"round": 5, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1871, "delivered": 358, "own": -1}
+{"round": 5, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 391, "delivered": 391, "own": 0}
+{"round": 5, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 77, "delivered": 77, "own": 0}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 390, "delivered": 2, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 390, "delivered": 2, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 390, "delivered": 2, "own": 2}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 85, "delivered": 1, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 85, "delivered": 1, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 85, "delivered": 1, "own": 1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1875, "delivered": 1517, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1875, "delivered": 358, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 390, "delivered": 0, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 390, "delivered": 0, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 390, "delivered": 0, "own": 0}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 85, "delivered": 0, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 85, "delivered": 0, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 85, "delivered": 0, "own": 0}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1871, "delivered": 1513, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1888, "delivered": 358, "own": -1}
+{"round": 5, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 386, "delivered": 392, "own": -1}
+{"round": 5, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 71, "delivered": 68, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 390, "delivered": 383, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 393, "delivered": 384, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 392, "delivered": 392, "own": 0}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 107, "delivered": 77, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 69, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 69, "delivered": 69, "own": 0}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1867, "delivered": 1509, "own": -1}
+{"round": 5, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1886, "delivered": 358, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 383, "delivered": 2, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 383, "delivered": 2, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 383, "delivered": 2, "own": 2}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": 1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1886, "delivered": 1528, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1886, "delivered": 358, "own": -1}
+{"round": 5, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 6, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 402, "delivered": 400, "own": 2}
+{"round": 6, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 82, "delivered": 80, "own": 1}
+{"round": 6, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1921, "delivered": 1562, "own": -1}
+{"round": 6, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1921, "delivered": 359, "own": -1}
+{"round": 6, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 394, "delivered": 0, "own": 0}
+{"round": 6, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 82, "delivered": 0, "own": 0}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 389, "delivered": 2, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 389, "delivered": 2, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 389, "delivered": 2, "own": 2}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": 1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1942, "delivered": 1583, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1942, "delivered": 359, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 391, "delivered": 2, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 391, "delivered": 2, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 391, "delivered": 2, "own": 2}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 81, "delivered": 1, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 81, "delivered": 1, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 81, "delivered": 1, "own": 1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1942, "delivered": 1583, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1942, "delivered": 359, "own": -1}
+{"round": 6, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 393, "delivered": 0, "own": -1}
+{"round": 6, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 83, "delivered": 0, "own": -1}
+{"round": 6, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 418, "own": 2}
+{"round": 6, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 80, "own": 1}
+{"round": 6, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1914, "delivered": 1555, "own": -1}
+{"round": 6, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1914, "delivered": 359, "own": -1}
+{"round": 6, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 418, "own": 0}
+{"round": 6, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 80, "own": 0}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 411, "delivered": 408, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 414, "delivered": 408, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 416, "own": 0}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 88, "delivered": 79, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 91, "delivered": 80, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 91, "delivered": 80, "own": 0}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1896, "delivered": 1537, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1900, "delivered": 359, "own": -1}
+{"round": 6, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 430, "delivered": 416, "own": -1}
+{"round": 6, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 102, "delivered": 79, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 433, "delivered": 0, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 433, "delivered": 0, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 408, "delivered": 0, "own": 0}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 86, "delivered": 0, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 86, "delivered": 0, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 86, "delivered": 0, "own": 0}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1898, "delivered": 1539, "own": -1}
+{"round": 6, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1898, "delivered": 359, "own": -1}
+{"round": 6, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": 2}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 88, "delivered": 1, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 88, "delivered": 1, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 88, "delivered": 1, "own": 1}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1898, "delivered": 1539, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1898, "delivered": 359, "own": -1}
+{"round": 7, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 420, "delivered": 0, "own": -1}
+{"round": 7, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 90, "delivered": 0, "own": -1}
+{"round": 7, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 424, "delivered": 417, "own": -1}
+{"round": 7, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 92, "delivered": 79, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 426, "delivered": 0, "own": 0}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 92, "delivered": 0, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 92, "delivered": 0, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 92, "delivered": 0, "own": 0}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1887, "delivered": 1528, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1887, "delivered": 359, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": 2}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": 1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1895, "delivered": 1536, "own": -1}
+{"round": 7, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1895, "delivered": 359, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 411, "delivered": 409, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 411, "delivered": 409, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 416, "own": 0}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 79, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 81, "delivered": 79, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 81, "delivered": 79, "own": 0}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1887, "delivered": 1528, "own": -1}
+{"round": 7, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1883, "delivered": 359, "own": -1}
+{"round": 7, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 417, "own": 2}
+{"round": 7, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 78, "own": 1}
+{"round": 7, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1864, "delivered": 1505, "own": -1}
+{"round": 7, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1864, "delivered": 359, "own": -1}
+{"round": 7, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 417, "own": 0}
+{"round": 7, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 78, "own": 0}
+{"round": 7, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 413, "delivered": 413, "own": 2}
+{"round": 7, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 71, "own": 1}
+{"round": 7, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 1516, "own": -1}
+{"round": 7, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 360, "own": -1}
+{"round": 7, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 405, "delivered": 0, "own": 0}
+{"round": 7, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 0, "own": 0}
+{"round": 7, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 8, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 414, "delivered": 0, "own": -1}
+{"round": 8, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 75, "delivered": 0, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 418, "delivered": 2, "own": 2}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": 1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 1516, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 360, "own": -1}
+{"round": 8, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 413, "delivered": 413, "own": 2}
+{"round": 8, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 69, "own": 1}
+{"round": 8, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1923, "delivered": 1563, "own": -1}
+{"round": 8, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1923, "delivered": 360, "own": -1}
+{"round": 8, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 405, "delivered": 0, "own": 0}
+{"round": 8, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 0, "own": 0}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 405, "delivered": 2, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 405, "delivered": 2, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 405, "delivered": 2, "own": 2}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 69, "delivered": 1, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 69, "delivered": 1, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 69, "delivered": 1, "own": 1}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1910, "delivered": 1550, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1910, "delivered": 360, "own": -1}
+{"round": 8, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 411, "delivered": 409, "own": 2}
+{"round": 8, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 68, "own": 1}
+{"round": 8, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1935, "delivered": 1575, "own": -1}
+{"round": 8, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1935, "delivered": 360, "own": -1}
+{"round": 8, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 412, "delivered": 409, "own": 0}
+{"round": 8, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 67, "own": 0}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 395, "delivered": 0, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 396, "delivered": 0, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 396, "delivered": 0, "own": 0}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": 0}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1953, "delivered": 1591, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1953, "delivered": 362, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 408, "delivered": 407, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 409, "delivered": 408, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 417, "delivered": 416, "own": 0}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 66, "delivered": 66, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 66, "delivered": 66, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 66, "own": 0}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1940, "delivered": 1578, "own": -1}
+{"round": 8, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1938, "delivered": 362, "own": -1}
+{"round": 8, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 412, "delivered": 416, "own": -1}
+{"round": 8, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 68, "delivered": 66, "own": -1}
+{"round": 8, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 9, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 421, "delivered": 0, "own": -1}
+{"round": 9, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 71, "delivered": 0, "own": -1}
+{"round": 9, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 438, "own": 2}
+{"round": 9, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 89, "delivered": 73, "own": 1}
+{"round": 9, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1901, "delivered": 1540, "own": -1}
+{"round": 9, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1900, "delivered": 361, "own": -1}
+{"round": 9, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": 0}
+{"round": 9, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 102, "delivered": 0, "own": 0}
+{"round": 9, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 437, "own": 2}
+{"round": 9, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 74, "delivered": 74, "own": 1}
+{"round": 9, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 1503, "own": -1}
+{"round": 9, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 360, "own": -1}
+{"round": 9, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 437, "own": 0}
+{"round": 9, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 74, "delivered": 74, "own": 0}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 2, "own": 2}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 75, "delivered": 1, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 75, "delivered": 1, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 75, "delivered": 1, "own": 1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 1503, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 360, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": 0}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 75, "delivered": 0, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 75, "delivered": 0, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 75, "delivered": 0, "own": 0}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 1503, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 360, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 2, "own": 2}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": 1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 1503, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 360, "own": -1}
+{"round": 9, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 436, "delivered": 435, "own": -1}
+{"round": 9, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 78, "delivered": 73, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 438, "delivered": 427, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 438, "delivered": 427, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 447, "delivered": 436, "own": 0}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 79, "delivered": 73, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 73, "delivered": 73, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 73, "delivered": 73, "own": 0}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 1503, "own": -1}
+{"round": 9, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 360, "own": -1}
+{"round": 9, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 10, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 435, "delivered": 434, "own": -1}
+{"round": 10, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 76, "delivered": 73, "own": -1}
+{"round": 10, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 439, "delivered": 0, "own": -1}
+{"round": 10, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 441, "delivered": 0, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 441, "delivered": 0, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 441, "delivered": 0, "own": 0}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": 0}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1881, "delivered": 1521, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1896, "delivered": 360, "own": -1}
+{"round": 10, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 422, "own": 2}
+{"round": 10, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 99, "delivered": 78, "own": 1}
+{"round": 10, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1871, "delivered": 1511, "own": -1}
+{"round": 10, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1871, "delivered": 360, "own": -1}
+{"round": 10, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 430, "delivered": 422, "own": 0}
+{"round": 10, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 99, "delivered": 78, "own": 0}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 417, "delivered": 2, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 417, "delivered": 2, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 417, "delivered": 2, "own": 2}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": 1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1873, "delivered": 1513, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1873, "delivered": 360, "own": -1}
+{"round": 10, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 425, "own": 2}
+{"round": 10, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 81, "delivered": 80, "own": 1}
+{"round": 10, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 1520, "own": -1}
+{"round": 10, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 360, "own": -1}
+{"round": 10, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 0, "own": 0}
+{"round": 10, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 81, "delivered": 0, "own": 0}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 417, "delivered": 2, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 417, "delivered": 2, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 417, "delivered": 2, "own": 2}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": 1}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 1533, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 360, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 417, "delivered": 415, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 417, "delivered": 415, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 423, "own": 0}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 79, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 80, "delivered": 79, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 79, "own": 0}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 1533, "own": -1}
+{"round": 10, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 360, "own": -1}
+{"round": 10, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 11, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 423, "delivered": 421, "own": 2}
+{"round": 11, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 80, "own": 1}
+{"round": 11, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 1501, "own": -1}
+{"round": 11, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1861, "delivered": 360, "own": -1}
+{"round": 11, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 415, "delivered": 0, "own": 0}
+{"round": 11, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 0, "own": 0}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 416, "delivered": 0, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 416, "delivered": 0, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 416, "delivered": 0, "own": 0}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 0, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 81, "delivered": 0, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 81, "delivered": 0, "own": 0}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 1502, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 360, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 416, "delivered": 411, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 416, "delivered": 411, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 420, "own": 0}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 82, "delivered": 79, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 82, "delivered": 79, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 82, "delivered": 79, "own": 0}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 1501, "own": -1}
+{"round": 11, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 361, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 412, "delivered": 2, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 412, "delivered": 2, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 412, "delivered": 2, "own": 2}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 1, "own": 1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 1501, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 361, "own": -1}
+{"round": 11, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 414, "delivered": 418, "own": -1}
+{"round": 11, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 82, "delivered": 79, "own": -1}
+{"round": 11, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 418, "delivered": 0, "own": -1}
+{"round": 11, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 84, "delivered": 0, "own": -1}
+{"round": 11, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 422, "own": 2}
+{"round": 11, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 85, "delivered": 83, "own": 1}
+{"round": 11, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1866, "delivered": 1505, "own": -1}
+{"round": 11, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1866, "delivered": 361, "own": -1}
+{"round": 11, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 421, "own": 0}
+{"round": 11, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 85, "delivered": 83, "own": 0}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 411, "delivered": 2, "own": 2}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 83, "delivered": 1, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 83, "delivered": 1, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 83, "delivered": 1, "own": 1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1871, "delivered": 1510, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1875, "delivered": 361, "own": -1}
+{"round": 11, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 12, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 418, "own": 2}
+{"round": 12, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 77, "own": 1}
+{"round": 12, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1900, "delivered": 1539, "own": -1}
+{"round": 12, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1900, "delivered": 361, "own": -1}
+{"round": 12, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 421, "delivered": 418, "own": 0}
+{"round": 12, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 77, "own": 0}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 402, "delivered": 401, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 402, "delivered": 401, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 410, "delivered": 409, "own": 0}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 76, "delivered": 76, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 76, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 76, "own": 0}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1895, "delivered": 1534, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1897, "delivered": 361, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 404, "delivered": 2, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 404, "delivered": 2, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 404, "delivered": 2, "own": 2}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": 1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1899, "delivered": 1538, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1899, "delivered": 361, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 406, "delivered": 2, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 406, "delivered": 2, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 406, "delivered": 2, "own": 2}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": 1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1899, "delivered": 1538, "own": -1}
+{"round": 12, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1899, "delivered": 361, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 406, "delivered": 0, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 408, "delivered": 0, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 408, "delivered": 0, "own": 0}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 80, "delivered": 0, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 80, "delivered": 0, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 80, "delivered": 0, "own": 0}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1902, "delivered": 1540, "own": -1}
+{"round": 12, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1902, "delivered": 362, "own": -1}
+{"round": 12, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 408, "delivered": 413, "own": -1}
+{"round": 12, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 78, "delivered": 76, "own": -1}
+{"round": 12, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 412, "delivered": 0, "own": -1}
+{"round": 12, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 80, "delivered": 0, "own": -1}
+{"round": 12, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 421, "own": 2}
+{"round": 12, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 76, "own": 1}
+{"round": 12, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1902, "delivered": 1540, "own": -1}
+{"round": 12, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1902, "delivered": 362, "own": -1}
+{"round": 12, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 414, "delivered": 0, "own": 0}
+{"round": 12, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 79, "delivered": 0, "own": 0}
+{"round": 12, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 2, "own": 2}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": 1}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1900, "delivered": 1538, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1900, "delivered": 362, "own": -1}
+{"round": 13, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 441, "delivered": 431, "own": 2}
+{"round": 13, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 114, "delivered": 78, "own": 1}
+{"round": 13, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1940, "delivered": 1578, "own": -1}
+{"round": 13, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1940, "delivered": 362, "own": -1}
+{"round": 13, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 441, "delivered": 431, "own": 0}
+{"round": 13, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 114, "delivered": 78, "own": 0}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 431, "delivered": 423, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 431, "delivered": 423, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 439, "delivered": 431, "own": 0}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 101, "delivered": 79, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 101, "delivered": 79, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 79, "delivered": 79, "own": 0}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1897, "delivered": 1535, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1892, "delivered": 362, "own": -1}
+{"round": 13, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 428, "delivered": 0, "own": -1}
+{"round": 13, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 81, "delivered": 0, "own": -1}
+{"round": 13, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 454, "delivered": 448, "own": 2}
+{"round": 13, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 78, "own": 1}
+{"round": 13, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1905, "delivered": 1542, "own": -1}
+{"round": 13, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1905, "delivered": 363, "own": -1}
+{"round": 13, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 0, "own": 0}
+{"round": 13, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": 0}
+{"round": 13, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 447, "delivered": 440, "own": -1}
+{"round": 13, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 83, "delivered": 77, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 449, "delivered": 0, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 431, "delivered": 0, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 432, "delivered": 0, "own": 0}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 77, "delivered": 0, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 77, "delivered": 0, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 77, "delivered": 0, "own": 0}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 1544, "own": -1}
+{"round": 13, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1905, "delivered": 363, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 435, "delivered": 2, "own": 2}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": 1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 1544, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 363, "own": -1}
+{"round": 13, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 440, "delivered": 429, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 433, "delivered": 430, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 442, "delivered": 439, "own": 0}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 77, "delivered": 77, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 77, "delivered": 77, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 77, "delivered": 77, "own": 0}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1909, "delivered": 1546, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 363, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 436, "delivered": 0, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 436, "delivered": 0, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 433, "delivered": 0, "own": 0}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": 0}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1892, "delivered": 1529, "own": -1}
+{"round": 14, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1895, "delivered": 363, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 436, "delivered": 2, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 436, "delivered": 2, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 2, "own": 2}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 79, "delivered": 1, "own": 1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1895, "delivered": 1532, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1895, "delivered": 363, "own": -1}
+{"round": 14, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 425, "own": 2}
+{"round": 14, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 75, "delivered": 73, "own": 1}
+{"round": 14, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 1544, "own": -1}
+{"round": 14, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1907, "delivered": 363, "own": -1}
+{"round": 14, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 421, "own": 0}
+{"round": 14, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 75, "delivered": 73, "own": 0}
+{"round": 14, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 425, "delivered": 409, "own": -1}
+{"round": 14, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 76, "delivered": 74, "own": -1}
+{"round": 14, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 430, "delivered": 0, "own": -1}
+{"round": 14, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 78, "delivered": 0, "own": -1}
+{"round": 14, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 466, "delivered": 438, "own": 2}
+{"round": 14, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 75, "own": 1}
+{"round": 14, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1897, "delivered": 1534, "own": -1}
+{"round": 14, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1897, "delivered": 363, "own": -1}
+{"round": 14, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 456, "delivered": 0, "own": 0}
+{"round": 14, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 0, "own": 0}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 454, "delivered": 2, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 454, "delivered": 2, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 454, "delivered": 2, "own": 2}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 76, "delivered": 1, "own": 1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 1517, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 363, "own": -1}
+{"round": 14, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 462, "delivered": 2, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 462, "delivered": 2, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 462, "delivered": 2, "own": 2}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 78, "delivered": 1, "own": 1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1888, "delivered": 1525, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1888, "delivered": 363, "own": -1}
+{"round": 15, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 460, "delivered": 422, "own": 2}
+{"round": 15, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 66, "own": 1}
+{"round": 15, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1941, "delivered": 1578, "own": -1}
+{"round": 15, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1936, "delivered": 363, "own": -1}
+{"round": 15, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 445, "delivered": 0, "own": 0}
+{"round": 15, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": 0}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 451, "delivered": 410, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 451, "delivered": 410, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 450, "delivered": 420, "own": 0}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 65, "delivered": 65, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 65, "delivered": 65, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 65, "own": 0}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1853, "delivered": 1490, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1853, "delivered": 363, "own": -1}
+{"round": 15, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 448, "delivered": 0, "own": -1}
+{"round": 15, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 452, "delivered": 0, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 453, "delivered": 0, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 456, "delivered": 0, "own": 0}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": 0}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 1499, "own": -1}
+{"round": 15, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1862, "delivered": 363, "own": -1}
+{"round": 15, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 443, "delivered": 417, "own": -1}
+{"round": 15, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 71, "delivered": 65, "own": -1}
+{"round": 15, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 442, "delivered": 437, "own": 2}
+{"round": 15, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 67, "own": 1}
+{"round": 15, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1857, "delivered": 1494, "own": -1}
+{"round": 15, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1857, "delivered": 363, "own": -1}
+{"round": 15, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 444, "delivered": 438, "own": 0}
+{"round": 15, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 67, "own": 0}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 440, "delivered": 2, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 440, "delivered": 2, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 440, "delivered": 2, "own": 2}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 72, "delivered": 1, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 72, "delivered": 1, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 72, "delivered": 1, "own": 1}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 1496, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 363, "own": -1}
+{"round": 15, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 447, "delivered": 2, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 447, "delivered": 2, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 447, "delivered": 2, "own": 2}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 74, "delivered": 1, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 74, "delivered": 1, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 74, "delivered": 1, "own": 1}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 1496, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 363, "own": -1}
+{"round": 16, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 449, "delivered": 0, "own": -1}
+{"round": 16, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": 2}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": 1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 1496, "own": -1}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 363, "own": -1}
+{"round": 16, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 411, "delivered": 410, "own": 2}
+{"round": 16, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 66, "own": 1}
+{"round": 16, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 1517, "own": -1}
+{"round": 16, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1879, "delivered": 363, "own": -1}
+{"round": 16, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 415, "delivered": 414, "own": 0}
+{"round": 16, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 66, "own": 0}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 418, "delivered": 408, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 418, "delivered": 408, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 416, "own": 0}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 67, "delivered": 65, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 67, "delivered": 65, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 65, "own": 0}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1864, "delivered": 1501, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1864, "delivered": 363, "own": -1}
+{"round": 16, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 421, "delivered": 417, "own": -1}
+{"round": 16, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 65, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 424, "delivered": 0, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 424, "delivered": 0, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 424, "delivered": 0, "own": 0}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": 0}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1865, "delivered": 1502, "own": -1}
+{"round": 16, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1863, "delivered": 363, "own": -1}
+{"round": 16, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 410, "delivered": 409, "own": 2}
+{"round": 16, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 68, "own": 1}
+{"round": 16, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1878, "delivered": 1515, "own": -1}
+{"round": 16, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1878, "delivered": 363, "own": -1}
+{"round": 16, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 401, "delivered": 0, "own": 0}
+{"round": 16, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 0, "own": 0}
+{"round": 16, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 17, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 410, "delivered": 0, "own": -1}
+{"round": 17, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 72, "delivered": 0, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 413, "delivered": 398, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 413, "delivered": 398, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 422, "delivered": 407, "own": 0}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 72, "delivered": 67, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 72, "delivered": 67, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 72, "delivered": 67, "own": 0}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1859, "delivered": 1496, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1854, "delivered": 363, "own": -1}
+{"round": 17, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 402, "delivered": 407, "own": -1}
+{"round": 17, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 67, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 406, "delivered": 2, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 406, "delivered": 2, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 406, "delivered": 2, "own": 2}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": 1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1849, "delivered": 1486, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1849, "delivered": 363, "own": -1}
+{"round": 17, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 416, "own": 2}
+{"round": 17, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 67, "own": 1}
+{"round": 17, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 1530, "own": -1}
+{"round": 17, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 363, "own": -1}
+{"round": 17, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 416, "own": 0}
+{"round": 17, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 67, "own": 0}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 408, "delivered": 0, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 408, "delivered": 0, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 408, "delivered": 0, "own": 0}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": 0}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1866, "delivered": 1503, "own": -1}
+{"round": 17, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1870, "delivered": 363, "own": -1}
+{"round": 17, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 434, "delivered": 427, "own": 2}
+{"round": 17, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 67, "own": 1}
+{"round": 17, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1878, "delivered": 1515, "own": -1}
+{"round": 17, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1877, "delivered": 363, "own": -1}
+{"round": 17, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 425, "delivered": 0, "own": 0}
+{"round": 17, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 67, "delivered": 0, "own": 0}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 419, "delivered": 2, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 419, "delivered": 2, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 419, "delivered": 2, "own": 2}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 1, "own": 1}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1889, "delivered": 1526, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1889, "delivered": 363, "own": -1}
+{"round": 17, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 427, "delivered": 2, "own": 2}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 70, "delivered": 1, "own": 1}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1889, "delivered": 1526, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1889, "delivered": 363, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 429, "delivered": 2, "own": 2}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 1, "own": 1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1888, "delivered": 1525, "own": -1}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1890, "delivered": 363, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 429, "delivered": 406, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 429, "delivered": 406, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 438, "delivered": 414, "own": 0}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 71, "delivered": 66, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 71, "delivered": 66, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 71, "delivered": 66, "own": 0}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1890, "delivered": 1527, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1888, "delivered": 363, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 409, "delivered": 0, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 410, "delivered": 0, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 410, "delivered": 0, "own": 0}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 0, "own": 0}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1892, "delivered": 1529, "own": -1}
+{"round": 18, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1892, "delivered": 363, "own": -1}
+{"round": 18, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 414, "delivered": 412, "own": -1}
+{"round": 18, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 68, "delivered": 66, "own": -1}
+{"round": 18, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 420, "delivered": 0, "own": -1}
+{"round": 18, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 70, "delivered": 0, "own": -1}
+{"round": 18, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 420, "delivered": 416, "own": 2}
+{"round": 18, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 65, "own": 1}
+{"round": 18, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 1530, "own": -1}
+{"round": 18, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1893, "delivered": 363, "own": -1}
+{"round": 18, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 412, "delivered": 0, "own": 0}
+{"round": 18, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 0, "own": 0}
+{"round": 18, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 436, "delivered": 431, "own": 2}
+{"round": 18, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 68, "own": 1}
+{"round": 18, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1878, "delivered": 1514, "own": -1}
+{"round": 18, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1878, "delivered": 364, "own": -1}
+{"round": 18, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 437, "delivered": 432, "own": 0}
+{"round": 18, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 68, "delivered": 68, "own": 0}
+{"round": 18, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
+{"round": 19, "caller": "netstat", "launcher": "shell", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 440, "delivered": 429, "own": -1}
+{"round": 19, "caller": "netstat", "launcher": "shell", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 68, "delivered": 67, "own": -1}
+{"round": 19, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 407, "delivered": 405, "own": 2}
+{"round": 19, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 69, "delivered": 68, "own": 1}
+{"round": 19, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1886, "delivered": 1522, "own": -1}
+{"round": 19, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1885, "delivered": 364, "own": -1}
+{"round": 19, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 398, "delivered": 0, "own": 0}
+{"round": 19, "caller": "developer-id", "launcher": "adhoc-launcher", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 69, "delivered": 0, "own": 0}
+{"round": 19, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p tcp", "rc": 0, "errno": 0, "announced": 397, "delivered": 0, "own": -1}
+{"round": 19, "caller": "netstat", "launcher": "adhoc-launcher", "table": "netstat -p udp", "rc": 0, "errno": 0, "announced": 69, "delivered": 0, "own": -1}
+{"round": 19, "caller": "developer-id", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 397, "delivered": 395, "own": 2}
+{"round": 19, "caller": "developer-id", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": 1}
+{"round": 19, "caller": "developer-id", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 1515, "own": -1}
+{"round": 19, "caller": "developer-id", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1880, "delivered": 365, "own": -1}
+{"round": 19, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 397, "delivered": 394, "own": 0}
+{"round": 19, "caller": "developer-id", "launcher": "shell", "table": "sysctl child: net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 64, "delivered": 64, "own": 0}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 392, "delivered": 2, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 392, "delivered": 2, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 392, "delivered": 2, "own": 2}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 65, "delivered": 1, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 65, "delivered": 1, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 65, "delivered": 1, "own": 1}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 1511, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 365, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 394, "delivered": 2, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 394, "delivered": 2, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 394, "delivered": 2, "own": 2}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 66, "delivered": 1, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 66, "delivered": 1, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 66, "delivered": 1, "own": 1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 1511, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 365, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 394, "delivered": 375, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 398, "delivered": 379, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 390, "delivered": 387, "own": 0}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 63, "delivered": 63, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 63, "delivered": 63, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 63, "delivered": 63, "own": 0}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1872, "delivered": 1508, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "shell", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1879, "delivered": 364, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist", "rc": 0, "errno": 0, "announced": 390, "delivered": 0, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist64", "rc": 0, "errno": 0, "announced": 390, "delivered": 0, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.tcp.pcblist_n", "rc": 0, "errno": 0, "announced": 390, "delivered": 0, "own": 0}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist", "rc": 0, "errno": 0, "announced": 63, "delivered": 0, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist64", "rc": 0, "errno": 0, "announced": 63, "delivered": 0, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.inet.udp.pcblist_n", "rc": 0, "errno": 0, "announced": 63, "delivered": 0, "own": 0}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.stream.pcblist_n", "rc": 0, "errno": 0, "announced": 1881, "delivered": 1517, "own": -1}
+{"round": 19, "caller": "sysctl", "launcher": "adhoc-launcher", "table": "net.local.dgram.pcblist_n", "rc": 0, "errno": 0, "announced": 1876, "delivered": 364, "own": -1}
+{"round": 19, "caller": "adhoc", "launcher": "shell", "table": "scope", "own_seen": 2, "child_seen": 0, "delivered": 2}
